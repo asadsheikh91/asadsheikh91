@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:44:32.195Z",
+ "generatedAt": "2026-12-26T10:14:09.726Z",
  "calendar": {
   "source": "html",
   "days": [
@@ -1852,14 +1852,27 @@
     "date": "2026-12-25",
     "level": 0,
     "count": 0
+   },
+   {
+    "date": "2026-12-26",
+    "level": 2,
+    "count": 3
    }
   ]
  },
  "repos": [
   {
+   "name": "llm_inference_digital_twin_fidelity",
+   "language": "Jupyter Notebook",
+   "pushed": "2026-12-25T21:29:38Z",
+   "created": "2026-09-11T13:48:59Z",
+   "description": null,
+   "url": "https://github.com/asadsheikh91/llm_inference_digital_twin_fidelity"
+  },
+  {
    "name": "asadsheikh91",
    "language": "JavaScript",
-   "pushed": "2026-12-24T10:35:59Z",
+   "pushed": "2026-12-25T10:44:33Z",
    "created": "2026-10-06T08:56:22Z",
    "description": null,
    "url": "https://github.com/asadsheikh91/asadsheikh91"
@@ -1935,14 +1948,6 @@
    "created": "2026-10-12T09:50:18Z",
    "description": null,
    "url": "https://github.com/asadsheikh91/CS2Helper"
-  },
-  {
-   "name": "llm_inference_digital_twin_fidelity",
-   "language": "Python",
-   "pushed": "2026-10-10T16:35:50Z",
-   "created": "2026-09-11T13:48:59Z",
-   "description": null,
-   "url": "https://github.com/asadsheikh91/llm_inference_digital_twin_fidelity"
   },
   {
    "name": "demo-nic",
